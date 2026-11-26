@@ -1,0 +1,414 @@
+{
+ "s0a": {
+  "audio": 5.862,
+  "beat": 6.3667,
+  "starts": [
+   0.15,
+   2.69
+  ],
+  "sentences": [
+   "The Metro Fare Mystery.",
+   "Solving a three by three system with Gaussian elimination."
+  ]
+ },
+ "h1": {
+  "audio": 9.303,
+  "beat": 9.8,
+  "starts": [
+   0.0,
+   5.57
+  ],
+  "sentences": [
+   "Imagine you ride the metro every day, but today the fare display at the station is broken.",
+   "You have no idea what a short, a medium, or a long trip costs."
+  ]
+ },
+ "h2": {
+  "audio": 5.037,
+  "beat": 5.6333,
+  "starts": [
+   0.0
+  ],
+  "sentences": [
+   "Luckily, three friends, Aman, Riya, and Karan, kept their weekly totals."
+  ]
+ },
+ "h3": {
+  "audio": 15.105,
+  "beat": 15.5667,
+  "starts": [
+   0.0,
+   4.04,
+   10.2
+  ],
+  "sentences": [
+   "Aman took one trip of each kind, and paid sixty rupees.",
+   "Riya took two short, three medium, and one long trip, and paid one hundred ten.",
+   "Karan took one short, two medium, and three long trips, and paid one hundred forty."
+  ]
+ },
+ "h4": {
+  "audio": 7.85,
+  "beat": 8.7,
+  "starts": [
+   0.0,
+   7.58
+  ],
+  "sentences": [
+   "Can we work out the fare of each trip type, using only these three totals?",
+   "Let's find out."
+  ]
+ },
+ "p1": {
+  "audio": 10.542,
+  "beat": 11.0333,
+  "starts": [
+   0.0,
+   4.33
+  ],
+  "sentences": [
+   "Each receipt gives us one equation.",
+   "And each equation is a flat plane in three dimensional fare space, where the axes are the short, medium, and long fares."
+  ]
+ },
+ "p2": {
+  "audio": 10.859,
+  "beat": 11.3333,
+  "starts": [
+   0.0,
+   7.6
+  ],
+  "sentences": [
+   "The real fares must satisfy all three equations at once, so they sit at the single point where the three planes meet.",
+   "Gaussian elimination is a clean way to find that point."
+  ]
+ },
+ "c1": {
+  "audio": 11.187,
+  "beat": 11.0667,
+  "starts": [
+   0.15,
+   2.385,
+   6.52
+  ],
+  "sentences": [
+   "First, let's organise the information.",
+   "Writing only the numbers gives us the augmented matrix.",
+   "The left block holds the coefficients, and the right column holds the totals."
+  ]
+ },
+ "c2": {
+  "audio": 12.887,
+  "beat": 13.2,
+  "starts": [
+   0.0,
+   5.159,
+   6.332,
+   8.628
+  ],
+  "sentences": [
+   "Gaussian elimination uses just three legal moves, called elementary row operations.",
+   "Swap two rows.",
+   "Scale a row by a non zero number.",
+   "Or replace a row by itself plus a multiple of another row."
+  ]
+ },
+ "c3": {
+  "audio": 12.327,
+  "beat": 12.6333,
+  "starts": [
+   0.0,
+   3.867,
+   10.128
+  ],
+  "sentences": [
+   "The first non zero entry in each row is called its pivot.",
+   "Our goal is echelon form, where every entry below a pivot is zero, forming a staircase.",
+   "From there, solving is easy."
+  ]
+ },
+ "v1": {
+  "audio": 13.653,
+  "beat": 13.9667,
+  "starts": [
+   0.0,
+   2.389,
+   5.624
+  ],
+  "sentences": [
+   "But why is it safe to change the equations?",
+   "Let's see it with just two equations first.",
+   "x plus y equals three, and two x plus y equals four, are two lines that cross at the point one comma two."
+  ]
+ },
+ "v2": {
+  "audio": 12.864,
+  "beat": 13.1667,
+  "starts": [
+   0.0,
+   4.277,
+   8.543
+  ],
+  "sentences": [
+   "Now replace the second equation by itself minus two times the first.",
+   "The result is simply y equals two, a flat horizontal line.",
+   "It looks different, but it still passes through the very same point."
+  ]
+ },
+ "v3": {
+  "audio": 14.076,
+  "beat": 14.4,
+  "starts": [
+   0.0,
+   1.71,
+   8.183
+  ],
+  "sentences": [
+   "The reason is simple.",
+   "A point that satisfies both original equations also satisfies any combination of them.",
+   "And since we can undo the step by adding the multiple back, no solution is gained or lost."
+  ]
+ },
+ "v4": {
+  "audio": 13.241,
+  "beat": 13.7,
+  "starts": [
+   0.0,
+   2.535
+  ],
+  "sentences": [
+   "In three dimensions it is the same story.",
+   "The row operation tilts one plane into a new one, but the new plane still passes through the true fare point."
+  ]
+ },
+ "w1": {
+  "audio": 11.325,
+  "beat": 11.2,
+  "starts": [
+   0.15,
+   0.3,
+   3.617
+  ],
+  "sentences": [
+   "Let's solve it.",
+   "We start with the augmented matrix.",
+   "The pivot of the first column is the one in the top row, so we use row one to clear everything beneath it."
+  ]
+ },
+ "w2": {
+  "audio": 22.292,
+  "beat": 22.6,
+  "starts": [
+   0.0,
+   6.099,
+   7.133,
+   8.884,
+   10.816,
+   13.039,
+   16.928
+  ],
+  "sentences": [
+   "To clear the two in row two, replace row two by row two minus two times row one.",
+   "Entry by entry:",
+   "two minus two is zero.",
+   "Three minus two is one.",
+   "One minus two is minus one.",
+   "And one hundred ten minus one hundred twenty is minus ten.",
+   "The new row two is zero, one, minus one, minus ten."
+  ]
+ },
+ "w3": {
+  "audio": 19.733,
+  "beat": 20.0333,
+  "starts": [
+   0.0,
+   2.579,
+   5.783,
+   7.899,
+   9.665,
+   11.357,
+   14.757
+  ],
+  "sentences": [
+   "Next, clear the one in row three.",
+   "Replace row three by row three minus row one.",
+   "One minus one is zero.",
+   "Two minus one is one.",
+   "Three minus one is two.",
+   "And one hundred forty minus sixty is eighty.",
+   "The new row three is zero, one, two, eighty."
+  ]
+ },
+ "w4": {
+  "audio": 23.204,
+  "beat": 23.5333,
+  "starts": [
+   0.0,
+   1.327,
+   6.1,
+   9.828,
+   11.924,
+   15.416,
+   18.676
+  ],
+  "sentences": [
+   "Column one is done.",
+   "The second pivot is the one in row two, so we use it to clear the entry below it.",
+   "Replace row three by row three minus row two.",
+   "One minus one is zero.",
+   "Two minus minus one is three.",
+   "And eighty minus minus ten is ninety.",
+   "The new row three is zero, zero, three, ninety."
+  ]
+ },
+ "w5": {
+  "audio": 13.298,
+  "beat": 13.7667,
+  "starts": [
+   0.0,
+   2.576,
+   6.452
+  ],
+  "sentences": [
+   "The matrix is now in echelon form:",
+   "a staircase of pivots, with zeros below each one.",
+   "Every step was reversible, so this simpler system has exactly the same solution as the original."
+  ]
+ },
+ "w6": {
+  "audio": 9.529,
+  "beat": 9.8333,
+  "starts": [
+   0.15,
+   2.552,
+   4.527
+  ],
+  "sentences": [
+   "Now we read it from the bottom up.",
+   "This is called back substitution.",
+   "The last row says three z equals ninety, so z equals thirty."
+  ]
+ },
+ "w7": {
+  "audio": 6.907,
+  "beat": 7.2333,
+  "starts": [
+   0.0,
+   2.551
+  ],
+  "sentences": [
+   "Put z equals thirty into row two.",
+   "y minus thirty equals minus ten, so y equals twenty."
+  ]
+ },
+ "w8": {
+  "audio": 6.917,
+  "beat": 7.2333,
+  "starts": [
+   0.0,
+   1.548
+  ],
+  "sentences": [
+   "Finally, row one.",
+   "x plus twenty plus thirty equals sixty, so x equals ten."
+  ]
+ },
+ "i1": {
+  "audio": 8.933,
+  "beat": 9.2333,
+  "starts": [
+   0.0,
+   2.86
+  ],
+  "sentences": [
+   "The station's fare board is back online.",
+   "A short trip costs ten rupees, a medium trip twenty, and a long trip thirty."
+  ]
+ },
+ "i2": {
+  "audio": 16.225,
+  "beat": 16.5333,
+  "starts": [
+   0.0,
+   2.3,
+   3.184,
+   6.391,
+   7.237,
+   10.561,
+   11.489,
+   15.079
+  ],
+  "sentences": [
+   "Let's check against every receipt.",
+   "Aman:",
+   "ten plus twenty plus thirty is sixty.",
+   "Riya:",
+   "twenty plus sixty plus thirty is one hundred ten.",
+   "Karan:",
+   "ten plus forty plus ninety is one hundred forty.",
+   "All three match."
+  ]
+ },
+ "i3": {
+  "audio": 6.733,
+  "beat": 6.6,
+  "starts": [
+   0.0,
+   4.329
+  ],
+  "sentences": [
+   "Geometrically, the three planes meet at exactly one point:",
+   "ten, twenty, thirty."
+  ]
+ },
+ "i4": {
+  "audio": 19.606,
+  "beat": 20.0667,
+  "starts": [
+   0.0,
+   4.211,
+   6.913,
+   12.431
+  ],
+  "sentences": [
+   "Notice that every variable column has a pivot.",
+   "That is what guarantees one unique solution.",
+   "If a row had turned into all zeros, there would be infinitely many solutions.",
+   "And if it had become zeros equal to a non zero number, there would be no solution at all."
+  ]
+ },
+ "t1": {
+  "audio": 20.913,
+  "beat": 20.8,
+  "starts": [
+   0.15,
+   0.801,
+   1.367,
+   6.117,
+   6.76,
+   11.64,
+   12.193
+  ],
+  "sentences": [
+   "Let's recap.",
+   "One:",
+   "a linear system can be written compactly as an augmented matrix.",
+   "Two:",
+   "row operations, swap, scale, and replace, never change the solution.",
+   "Three:",
+   "eliminate below each pivot to reach echelon form, then back substitute from the bottom up."
+  ]
+ },
+ "t2": {
+  "audio": 4.925,
+  "beat": 5.4,
+  "starts": [
+   0.0,
+   1.66
+  ],
+  "sentences": [
+   "Thanks for watching.",
+   "References and credits are on screen."
+  ]
+ }
+}

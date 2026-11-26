@@ -1,0 +1,5 @@
+manim==0.22.1        # needs system packages: ffmpeg, LaTeX (texlive + dvisvgm), pango/cairo headers
+kokoro-onnx          # AI text-to-speech (Kokoro-82M, Apache-2.0); model files from the kokoro-onnx GitHub releases
+soundfile
+numpy
+reportlab
